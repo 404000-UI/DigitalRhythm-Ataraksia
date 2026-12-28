@@ -19,9 +19,8 @@ function TestComponent() {
   const [nextPageImg] = useState(() => images[randInt()]);
 
   const selection = useSelectionStore((s) => s.selections[index]);
-  const renew = useSelectionStore((s) => s.renew);
 
-  const [index, setIndex]: [number, Function] = useState(1);
+  const [index, _]: [number, any] = useState(1);
   const question: string[] = [
     "시험기간임을 알고 공부하려다가도 계속해서 릴스를 넘긴다.",
     "스마트폰이 손에 없거나 알림이 울리지 않으면 괜히 불안하거나 허전하다.",
