@@ -1,0 +1,85 @@
+.hidden {
+  visibility: hidden;
+}
+
+.topPage,
+.middlePage,
+.bottomPage {
+  width: 100vw;
+
+  display: flex;
+}
+
+.topPage {
+  flex: 2;
+
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+}
+
+.middlePage {
+  flex: 8;
+
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.bottomPage {
+  flex: 2;
+
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  font-size: 15vw;
+  font-family: "Jalnan";
+
+  margin: 0;
+}
+
+h4 {
+  font-family: "Jalnan";
+  font-size: 6vw;
+  font-weight: 400;
+
+  word-break: keep-all;
+  overflow-wrap: break-word;
+
+  margin-top: 0;
+  margin-bottom: 4vh;
+
+  padding-right: 9vw;
+  padding-left: 12vw;
+}
+
+img.score {
+  width: 65vw;
+  height: auto;
+}
+
+.toPreviousPage {
+  width: 23vw;
+
+  margin-left: 7vw;
+}
+
+.toNextPage {
+  width: 23vw;
+
+  margin-right: 7vw;
+}
+
+figure {
+  margin: 0;
+  text-align: center;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #666;
+  word-break: keep-all;
+}

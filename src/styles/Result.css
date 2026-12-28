@@ -1,0 +1,66 @@
+.title,
+.img,
+.description {
+  width: 100vw;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  flex: 1;
+
+  justify-content: end;
+}
+
+.img {
+  flex: 1;
+
+  justify-content: center;
+}
+
+.description {
+  flex: 3;
+
+  justify-content: start;
+}
+
+h1 {
+  font-family: "Jalnan";
+  font-weight: 500;
+  font-size: 14vw;
+
+  margin: 0;
+}
+
+h4 {
+  font-family: "Jalnan";
+  font-weight: 400;
+  font-size: 6vw;
+
+  margin: 0;
+}
+
+h6 {
+  font-family: "Jeju";
+  font-weight: 300;
+  font-size: 5vw;
+
+  line-height: 1.5;
+
+  margin-top: 0;
+  margin-right: 10vw;
+  margin-left: 10vw;
+  margin-bottom: 0;
+}
+
+span {
+  margin: 0;
+  margin-bottom: 2vh;
+}
+
+img.resultImg {
+  width: 40vw;
+  height: auto;
+}
