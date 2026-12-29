@@ -39,10 +39,10 @@ function Test() {
   return (
     <div className="screen">
       <div className="topPage">
-        <h1>{index}</h1>
+        <h1 className="testH1">{index}</h1>
       </div>
       <div className="middlePage">
-        <h4>{question[index - 1]}</h4>
+        <h4 className="testH4">{question[index - 1]}</h4>
         <img
           className={`score score-1 ${selection == 1 ? "wiggle" : ""}`}
           src={score1Img}

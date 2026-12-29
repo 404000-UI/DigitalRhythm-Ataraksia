@@ -16,9 +16,14 @@
 
 * {
   background-color: white;
+  user-select: none;
 }
 
 body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
   margin: 0;
 }
 
@@ -48,7 +53,7 @@ div.screen {
 
   overflow-y: auto;
 
-  width: 100vw;
+  max-width: 40vh;
   height: 100vh;
 }
 
@@ -59,13 +64,13 @@ h5 {
 }
 
 .indexImg {
-  width: 70vw;
+  width: 70%;
   height: auto;
 
   margin-bottom: 5vh;
 }
 
 .indexBtn {
-  width: 50vw;
+  width: 50%;
   height: auto;
 }

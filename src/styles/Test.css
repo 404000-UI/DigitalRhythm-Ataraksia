@@ -5,7 +5,7 @@
 .topPage,
 .middlePage,
 .bottomPage {
-  width: 100vw;
+  width: 100%;
 
   display: flex;
 }
@@ -34,16 +34,16 @@
   align-items: center;
 }
 
-h1 {
-  font-size: 15vw;
+h1.testH1 {
+  font-size: 6vh;
   font-family: "Jalnan";
 
   margin: 0;
 }
 
-h4 {
+h4.testH4 {
   font-family: "Jalnan";
-  font-size: 6vw;
+  font-size: 2vh;
   font-weight: 400;
 
   word-break: keep-all;
@@ -52,25 +52,25 @@ h4 {
   margin-top: 0;
   margin-bottom: 4vh;
 
-  padding-right: 9vw;
-  padding-left: 12vw;
+  padding-right: 9%;
+  padding-left: 12%;
 }
 
 img.score {
-  width: 65vw;
+  width: 65%;
   height: auto;
 }
 
 .toPreviousPage {
-  width: 23vw;
+  width: 7vh;
 
-  margin-left: 7vw;
+  margin-left: 2vh;
 }
 
 .toNextPage {
-  width: 23vw;
+  width: 7vh;
 
-  margin-right: 7vw;
+  margin-right: 2vh;
 }
 
 figure {

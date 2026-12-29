@@ -48,15 +48,16 @@ function Result() {
   return (
     <div className="screen">
       <div className="title">
-        <h1>{resultDescription[code][0]}</h1>
-        <h4>{resultDescription[code][1]}</h4>
+        <h1 className="resultH1">{resultDescription[code][0]}</h1>
+        <h4 className="resultH4">{resultDescription[code][1]}</h4>
       </div>
       <div className="img">
         <img className="resultImg" src={resultDescription[code][2]} />
       </div>
       <div className="description">
-        <h6>{resultDescription[code][3]}</h6>
+        <h6 className="resultH6">{resultDescription[code][3]}</h6>
         <span
+        className="resultSpan"
           onClick={() => {
             window.location.href = "/";
           }}
