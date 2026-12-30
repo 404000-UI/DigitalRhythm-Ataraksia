@@ -80,6 +80,7 @@ figure {
 
 figcaption {
   font-size: 0.9rem;
+  font-family: "Jalnan";
   color: #666;
   word-break: keep-all;
 }

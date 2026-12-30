@@ -1,30 +1,33 @@
 .title,
-.img,
-.description {
+.description,
+.epicurusDiv,
+.whattodo {
   width: 100%;
 
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
 }
 
 .title {
-  flex: 1;
-
-  justify-content: end;
-}
-
-.img {
-  flex: 1;
-
-  justify-content: center;
+  flex: 3;
 }
 
 .description {
-  flex: 3;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
+  flex: 1;
+}
+
+.epicurusDiv {
+  flex: 1;
+}
+
+.whattodo {
+  flex: 1;
+}
+
+.highlight {
+  background: linear-gradient(transparent 60%, #c5e898 60%);
 }
 
 h1.resultH1 {
@@ -41,27 +44,52 @@ h4.resultH4 {
   font-size: 2vh;
 
   margin: 0;
+  margin-bottom: 2vh;
 }
 
-h6.resultH6 {
+h5.resultH5 {
   font-family: "Jeju";
   font-weight: 300;
   font-size: 2vh;
 
   line-height: 1.5;
 
-  margin-top: 0;
+  margin-top: 1vh;
   margin-right: 10%;
   margin-left: 10%;
   margin-bottom: 0;
 }
 
-span {
+li.resultLi {
+  font-family: "Jeju";
+  font-weight: 200;
+  font-size: 1.7vh;
+
+  line-height: 1.5;
+
+  margin-top: 0.5vh;
+  margin-right: 10%;
+  margin-left: 8%;
+  margin-bottom: 0;
+}
+
+span.resultSpan {
   margin: 0;
   margin-bottom: 2vh;
 }
 
 img.resultImg {
-  width: 40%;
+  width: 50%;
+  height: auto;
+}
+
+img.descriptionImg,
+img.whattodoImg {
+  width: 30%;
+  height: auto;
+}
+
+img.epicurus {
+  width: 80%;
   height: auto;
 }
